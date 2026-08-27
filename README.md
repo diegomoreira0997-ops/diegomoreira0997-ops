@@ -1,6 +1,6 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0A0D0B&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=4ADE80&size=35&center=true&vCenter=true&width=1000&lines=Hello%2C+My+Name+is+Diego+Moreira;I+study+Analysis+and+Systems+Development;Focused+on+Data+Analysis;From+Curitiba%2C+Brazil;Be+Welcome!+%3A%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=4ADE80&size=35&center=true&vCenter=true&width=1000&lines=Hello%2C+My+name+is+Diego+Moreira;I+study+Systems+Analysis+and+Development;Focused+on+Data+Analysis;From+Curitiba%2C+Brazil;Welcome!+%3A%29)](https://git.io/typing-svg)
 
 <div align="center">  
 <a href="https://www.linkedin.com/in/diegos1lva/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-4ADE80?style=for-the-badge&logo=linkedin&logoColor=0A0D0B"></a>

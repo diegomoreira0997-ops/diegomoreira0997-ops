@@ -1,47 +1,106 @@
-# Diego Silva
+<div align="center">
 
-**Microsoft 365 · Inteligência Artificial · Automação · Dados e BI**
+<img src="assets/capa-profissional.png" width="100%" alt="Diego Silva — Microsoft 365, IA e Automação" />
 
-Administrador de Redes Júnior na **Advant Tecnologia**, desde outubro de 2026, em atuação remota. Trabalho com administração Microsoft 365, suporte técnico a clientes corporativos, SharePoint Online, PowerShell e agentes de IA com Copilot Studio.
+### ☁️ Microsoft 365 · 🤖 Inteligência Artificial · ⚡ Automação · 📊 Dados e BI
 
-[Portfólio](https://diegomoreira0997-ops.github.io/dms-portfolio/) · [LinkedIn](https://www.linkedin.com/in/diegos1lva/)
+**Administrador de Redes Júnior na Advant Tecnologia**<br>
+Curitiba, Brasil · Trabalho remoto · Desde outubro de 2026
 
-## Minha atuação
+<a href="https://diegomoreira0997-ops.github.io/dms-portfolio/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-Explorar_projetos-06B6D4?style=for-the-badge" alt="Abrir portfólio" /></a>
+<a href="https://www.linkedin.com/in/diegos1lva/"><img src="https://img.shields.io/badge/LINKEDIN-Diego_Silva-7C3AED?style=for-the-badge" alt="Abrir LinkedIn" /></a>
 
-- **Microsoft 365:** administração de tenants, usuários, licenças e atendimento técnico.
-- **Automação:** desenvolvimento, adaptação e execução de scripts PowerShell para demandas administrativas.
-- **IA e agentes:** desenvolvimento, testes e publicação no Copilot Studio; integrações iniciais com Power Automate e acompanhamento de adoção do Microsoft 365 Copilot.
-- **Dados e BI:** projetos próprios com SQL, BigQuery, Power BI, DAX, Power Query e modelagem de dados.
+</div>
 
-## Projetos para explorar
+## 👋 Olá, sou o Diego!
 
-| Projeto | O que demonstra | Natureza |
-| --- | --- | --- |
-| [Storage Insight](https://github.com/diegomoreira0997-ops/dms-portfolio/tree/main/projects/storage-insight) | Inventário local com PowerShell, análise de armazenamento e relatórios HTML, CSV e JSON | Laboratório pessoal com dados fictícios |
-| [Portfólio profissional](https://diegomoreira0997-ops/dms-portfolio) | Experiência, projetos, demonstrações e documentação | Site pessoal |
-| [DMS Dashboard](https://github.com/diegomoreira0997-ops/dms-dashboard) | Gestão de carga horária docente, indicadores e exportações no navegador | Projeto próprio de análise e desenvolvimento |
-| [TheLook E-commerce](https://github.com/diegomoreira0997-ops/thelook-end-to-end-analytics) | SQL, BigQuery, modelo dimensional, DAX e Power BI | Projeto analítico com dados públicos |
-| [110 desafios SQL](https://github.com/diegomoreira0997-ops/sql-desafios) | Consultas, agregações, JOINs, subqueries e window functions | Prática com dados fictícios |
-| [Rótulo Diário](https://github.com/diegomoreira0997-ops/contador-calorias) | Aplicação web com JavaScript e Supabase | Projeto pessoal em desenvolvimento |
+Atuo com **administração Microsoft 365, suporte técnico a clientes corporativos, SharePoint Online, PowerShell e agentes de IA com Copilot Studio**. Minha base em Dados e Business Intelligence complementa a construção de soluções para processos empresariais.
 
-[Abrir demonstração do Storage Insight](https://diegomoreira0997-ops.github.io/dms-portfolio/projects/storage-insight/demo/relatorio.html) · [Baixar laboratório PowerShell](https://diegomoreira0997-ops.github.io/dms-portfolio/projects/storage-insight/storage-insight.zip)
+### ☁️ Experiência profissional
 
-## Tecnologias e nível de experiência
+<p>
+<img src="https://img.shields.io/badge/Microsoft_365-Administra%C3%A7%C3%A3o-0078D4?style=for-the-badge" alt="Microsoft 365 — Administração" />
+<img src="https://img.shields.io/badge/SharePoint-Online-038387?style=for-the-badge" alt="SharePoint Online" />
+<img src="https://img.shields.io/badge/PowerShell-Automa%C3%A7%C3%A3o-5391FE?style=for-the-badge" alt="PowerShell — Automação" />
+<img src="https://img.shields.io/badge/Copilot_Studio-Agentes_de_IA-8B5CF6?style=for-the-badge" alt="Copilot Studio — Agentes de IA" />
+<img src="https://img.shields.io/badge/Microsoft_365_Copilot-Ado%C3%A7%C3%A3o-00A6A6?style=for-the-badge" alt="Microsoft 365 Copilot — Adoção" />
+</p>
 
-| Contexto | Tecnologias |
-| --- | --- |
-| Experiência profissional prática | Microsoft 365, SharePoint Online, PowerShell, Microsoft 365 Copilot e Copilot Studio |
-| Projetos e estudos | SQL, BigQuery, Power BI, DAX, Power Query, JavaScript, Git e GitHub |
-| Conhecimentos em desenvolvimento | Microsoft Graph, APIs, Power Automate, Entra ID, Exchange Online, Purview, segurança e governança; Python e Pandas |
+- ☁️ **Ambientes Microsoft:** tenants, usuários, licenças e atendimento técnico.
+- ⚡ **Automação administrativa:** elaboração, adaptação e execução de scripts PowerShell.
+- 🤖 **Agentes de IA:** desenvolvimento, testes e publicação no Copilot Studio; integrações iniciais com Power Automate.
+- 📈 **Adoção do Copilot:** acompanhamento de utilização e demonstrações de casos corporativos.
 
-## Formação e próximos passos
+### 📊 Dados e desenvolvimento — projetos e estudos
 
-Tecnologia em **Análise e Desenvolvimento de Sistemas — Grupo Educacional Opet**, com conclusão prevista para dezembro de 2026.
+<p>
+<img src="https://img.shields.io/badge/SQL-00B4D8?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-Preparação para a **Microsoft AB-900**; AZ-900 no planejamento de estudos. Essas certificações ainda não foram obtidas.
+SQL, BigQuery, Power BI, DAX, Power Query e modelagem de dados aplicados em projetos próprios. JavaScript, Git e GitHub no desenvolvimento das aplicações.
 
-O próximo laboratório de IA está em preparação e depende da confirmação de acesso e autorização para uso e divulgação do ambiente de testes. Não está apresentado como projeto concluído.
+## 🚀 Projetos em destaque
+
+### ⚡ Storage Insight · PowerShell e armazenamento
+
+Laboratório pessoal com **dados fictícios**: inventário local, análise de consumo por pasta e extensão e relatórios **HTML, CSV e JSON**. Inclui testes e documentação; não exclui arquivos.
+
+[![Demonstração](https://img.shields.io/badge/DEMO-Abrir_relat%C3%B3rio-06B6D4?style=flat-square)](https://diegomoreira0997-ops.github.io/dms-portfolio/projects/storage-insight/demo/relatorio.html)
+[![Código](https://img.shields.io/badge/C%C3%93DIGO-Ver_projeto-8B5CF6?style=flat-square&logo=github)](https://github.com/diegomoreira0997-ops/dms-portfolio/tree/main/projects/storage-insight)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Laborat%C3%B3rio-0078D4?style=flat-square)](https://diegomoreira0997-ops.github.io/dms-portfolio/projects/storage-insight/storage-insight.zip)
+
+### 📈 DMS Dashboard · Análise e desenvolvimento
+
+Projeto próprio de gestão de carga horária docente, com indicadores, análises executiva, operacional e orçamentária e exportações no navegador.
+
+[Ver repositório](https://github.com/diegomoreira0997-ops/dms-dashboard)
+
+### 🛒 TheLook E-commerce · Dados e Business Intelligence
+
+Projeto analítico com dados públicos: **SQL → BigQuery → modelo dimensional → DAX → Power BI**.
+
+[Ver repositório](https://github.com/diegomoreira0997-ops/thelook-end-to-end-analytics)
+
+### 🗃️ 110 desafios SQL · Prática com dados fictícios
+
+Consultas, agregações, JOINs, subqueries e window functions, organizados por evolução técnica.
+
+[Ver desafios](https://github.com/diegomoreira0997-ops/sql-desafios)
+
+### 🍎 Rótulo Diário · Aplicação pessoal
+
+Registro de calorias e macronutrientes com **JavaScript e Supabase**. Projeto em desenvolvimento.
+
+[Ver repositório](https://github.com/diegomoreira0997-ops/contador-calorias)
+
+### 🌐 Portfólio profissional
+
+Experiência, casos de uso, demonstrações e documentação dos projetos.
+
+[Abrir site](https://diegomoreira0997-ops.github.io/dms-portfolio/) · [Ver código](https://github.com/diegomoreira0997-ops/dms-portfolio)
+
+## 🌱 Em desenvolvimento
+
+<p>
+<img src="https://img.shields.io/badge/Microsoft_Graph-APIs-0078D4?style=flat-square" alt="Microsoft Graph e APIs — em desenvolvimento" />
+<img src="https://img.shields.io/badge/Power_Automate-Integra%C3%A7%C3%B5es-7C3AED?style=flat-square" alt="Power Automate — integrações em desenvolvimento" />
+<img src="https://img.shields.io/badge/Python-Pandas-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python e Pandas — em desenvolvimento" />
+</p>
+
+Aprofundamento em Entra ID, Exchange Online, Purview, segurança, governança e políticas DLP. O próximo laboratório pessoal de IA está em preparação, aguardando confirmação de acesso e autorização de uso e divulgação do ambiente de testes.
+
+## 🎓 Formação
+
+**Tecnologia em Análise e Desenvolvimento de Sistemas — Grupo Educacional Opet**<br>
+Conclusão prevista: dezembro de 2026.
+
+📚 Preparação para **Microsoft AB-900**; **AZ-900** no planejamento de estudos. Certificações ainda não obtidas.
 
 ---
 
-Os novos laboratórios pessoais usam dados fictícios e são desenvolvidos com apoio de IA, com documentação do escopo e da validação. Scripts, credenciais e materiais corporativos de clientes não são disponibilizados aqui.
+🔒 Os novos laboratórios pessoais utilizam dados fictícios e são desenvolvidos com apoio de IA, com escopo e validação documentados. Materiais corporativos, credenciais e dados de clientes não são disponibilizados aqui.
